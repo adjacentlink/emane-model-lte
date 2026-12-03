@@ -16,7 +16,7 @@ RUN dnf -y install dependencies/*\.rpm
 
 # Build tools and depends
 RUN dnf -y install git gcc-c++ make autoconf automake libtool rpm-build
-RUN dnf -y install libxml2-devel libpcap-devel pcre-devel libuuid-devel
+RUN dnf -y install libxml2-devel libpcap-devel pcre2-devel libuuid-devel
 
 RUN git clone https://github.com/adjacentlink/emane-model-lte -b develop
 
