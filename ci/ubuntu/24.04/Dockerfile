@@ -13,7 +13,6 @@ WORKDIR /opt
 RUN mkdir -p dependencies
 COPY --from=gcr.io/automated-builds-303920/ubuntu24.04.emane /opt/built/* dependencies/
 COPY --from=gcr.io/automated-builds-303920/ubuntu24.04.opentestpoint /opt/built/* dependencies/
-COPY --from=gcr.io/automated-builds-303920/ubuntu24.04.openstatistic /opt/built/* dependencies/
 RUN dpkg -i dependencies/*; apt-get -y -f install
 
 # Build tools and dependencies
