@@ -45,6 +45,7 @@
 #include "statisticmanager.h"
 #include "utils.h"
 
+#include <emane/application/activitycoordinator.h>
 #include <emane/application/logger.h>
 #include <emane/application/nembuilder.h>
 #include <emane/utils/parameterconvert.h>
@@ -83,6 +84,7 @@ public:
   void stop();
 
 protected:
+  EMANE::Application::ActivityCoordinator activityCoordinator_;
   EMANE::Application::Logger logger_;
   StatisticManager statisticManager_;
 
