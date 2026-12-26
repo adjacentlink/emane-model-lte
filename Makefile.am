@@ -5,8 +5,9 @@ SUBDIRS= \
   src                 \
   demo
 
-edit = sed                                \
-       -e 's|@VERSION[@]|$(VERSION)|g'    \
+edit = sed \
+       -e 's|@EMANE_VERSION[@]|$(EMANE_VERSION)|g' \
+       -e 's|@VERSION[@]|$(VERSION)|g' \
        -e 's|@DATE_RFC2822[@]|$(DATE_RFC2822)|g'
 
 dist-hook:
