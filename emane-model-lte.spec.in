@@ -10,7 +10,7 @@ Group: Applications/System
 URL: https://github.com/adjacentlink/emane
 Source0: %{name}-%{version}.tar.gz
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root
-Requires: protobuf emane-libs >= 1.2.3
+Requires: protobuf emane-libs >= @EMANE_VERSION@
 Prefix: /usr
 Vendor: Adjacent Link LLC
 
