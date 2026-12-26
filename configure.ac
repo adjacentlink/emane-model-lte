@@ -1,5 +1,5 @@
 AC_COPYRIGHT([
-  Copyright (c) 2019-2023 - Adjacent Link LLC, Bridgewater, New Jersey
+  Copyright (c) 2019-2026 - Adjacent Link LLC, Bridgewater, New Jersey
   All rights reserved.
  
   Redistribution and use in source and binary forms, with or without
@@ -32,9 +32,9 @@ AC_COPYRIGHT([
   See toplevel COPYING for more information.
 ])
 
-AC_INIT([emane-model-lte],[1.0.11],[emane at adjacent link dot com])
+AC_INIT([emane-model-lte],[1.0.12],[emane at adjacent link dot com])
 
-EMANE_VERSION='1.2.3'
+EMANE_VERSION='1.7.1'
 AC_SUBST(EMANE_VERSION)
 
 AC_CONFIG_MACRO_DIR([m4])

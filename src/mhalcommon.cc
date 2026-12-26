@@ -65,6 +65,8 @@ EMANELTE::MHAL::MHALCommon::initialize(uint32_t sf_interval_msec, const mhal_con
       set_thread_priority(pthread_self(), parent_policy, parent_priority.sched_priority + 1);
     }
 
+  activityCoordinator_.openLocal();
+
   statisticManager_.start(mhal_config.statistic_service_endpoint, sf_interval_msec);
 
   init_emane();
